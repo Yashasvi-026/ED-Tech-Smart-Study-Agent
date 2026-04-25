@@ -67,7 +67,7 @@ Overall, the platform improves learning efficiency and provides a smart, organiz
 ---
 
 ##  Project Structure
-
+```bash
 smart-study-agent/
 │
 ├── smart-study-agent-backend/
@@ -105,9 +105,7 @@ smart-study-agent/
 │   │   ├── main.py
 │   │   └── __init__.py
 │   │
-│   ├── requirements.txt
-│   ├── .env
-│   └── venv/
+│   └──  requirements.txt
 │
 ├── smart-study-agent-frontend/
 │   ├── (HTML Pages)
@@ -118,15 +116,15 @@ smart-study-agent/
 │   │   ├── quiz-results.html
 │   │   ├── class.html
 │   │   ├── class-details.html
-│   │   └── announcement.html
+│   │   ├── announcement.html
+│   │   └── other html pages
 │   │
 │   ├── assets/
 │   ├── videos/
-│   ├── images/
-│   └── other UI files
+│   └── images/
 │
 └── README.md
-
+```
 
 ## Setup Instructions
 
